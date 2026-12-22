@@ -142,3 +142,7 @@ El juego arranca con **64 preguntas de ejemplo** repartidas en cuatro temas: SCR
 - La separación entre `<tema>.questions.json` y `<tema>.answers.json` (en `banks/`) es una mitigación contra exposición casual, no seguridad real (ver arriba) — no hay backend que pueda garantizar que las respuestas queden realmente ocultas.
 - La ronda bonus (Husky Jump) es una feature nueva — probada con grupos chicos, todavía no con una clase completa jugándola en simultáneo. El arte del husky y los conos son formas simples dibujadas en canvas, no ilustraciones.
 - Los efectos de sonido de la ronda bonus (salto/choque) dependen de que el navegador permita reproducir audio — algunos navegadores mobile lo bloquean sin una interacción previa del usuario en esa página; si no se escucha nada, revisá que el celular no esté en silencio antes de asumir que es un bug.
+
+## Licencia
+
+El código y los bancos de preguntas se publican con licencia [MIT](LICENSE). Los avatares de `avatars/` se generaron con IA y tienen una nota propia: ver [`CREDITS.md`](CREDITS.md).
